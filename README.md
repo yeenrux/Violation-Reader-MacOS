@@ -1,5 +1,6 @@
-forked: https://github.com/Bytecode745/Violation-Reader/
-base: https://github.com/yeenrux/Roblox-POC-Mac-External/
+forked: https://github.com/Bytecode745/Violation-Reader/<br>
+base: https://github.com/yeenrux/Roblox-POC-Mac-External/<br><br>
+https://discord.gg/urJGFzdA3s<br>
 
 Hyperion isn't supported on MacOS so all this does is reports Luau Violations
 
